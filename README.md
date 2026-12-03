@@ -10,7 +10,7 @@ A hands-on, structured learning repository covering the core building blocks of 
 
 ---
 
-## 📖 Overview
+## 📖Overview
 
 This repository is a personal knowledge base and playground for exploring **Generative AI** concepts step by step - starting from the fundamentals of chat and embedding models, moving through prompt engineering and structured outputs, and culminating in full **Retrieval-Augmented Generation (RAG)** pipelines backed by vector databases.
 
